@@ -1,0 +1,6 @@
+{
+  "name": "AIEDU - IA-GESTIÓN",
+  "description": "Herramienta técnica para Coordinadores Pedagógicos de la I.E. J.A. Rázuri. Automatización del análisis de Cuadernos de Campo alineado al MBDD del MINEDU.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Analysis", "Document Generation", "Multimodal Input"]
+}
